@@ -25,6 +25,26 @@ $ echo $CATALINA_OPTS
 -Xms512M -Xmx1G
 ```
 
+Tomcat 7 settings
+-------------
+```
+$ java -version
+java version "1.8.0_91"
+Java(TM) SE Runtime Environment (build 1.8.0_91-b14)
+Java HotSpot(TM) 64-Bit Server VM (build 25.91-b14, mixed mode)
+
+$ echo $CATALINA_OPTS
+-Xms512M -Xmx1G
+```
+
+Connection settings (`$CATALINA_HOME/conf/server.xml`): **default**
+```
+    <Connector port="8080" protocol="HTTP/1.1"
+               connectionTimeout="20000"
+               redirectPort="8443" />
+```
+
+
 Performance Test Results
 -------------
 
