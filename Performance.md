@@ -48,3 +48,8 @@ Connection settings (`$CATALINA_HOME/conf/server.xml`): **default**
 Performance Test Results
 -------------
 
+VisualVM memory/CPU consumption
+-------------
+
+2 CPUs, 500 users/sec
+[<img src="images/CPU_sampler.png" width="50%" height="50%" />](images/CPU_sampler.png)
