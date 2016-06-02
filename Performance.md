@@ -3,12 +3,13 @@ Performance Engineering
 
 Tools
 -------------
-- [VisualVM](https://docs.oracle.com/javase/8/docs/technotes/tools/unix/jvisualvm.html)
+- [VisualVM](http://docs.oracle.com/javase/8/docs/technotes/tools/unix/jvisualvm.html)
 - [Gatling](http://gatling.io)
 
 Computing Resources
 -------------
-```$ nproc 
+```
+$ nproc 
 1
 
 $ cat /proc/meminfo | grep MemTotal
