@@ -52,7 +52,7 @@ Performance Test Results
 |:---:|:---:|:---:|:---:|:---:|
 | 1 | 100 | 6 ms | [<img src="images/1CPU___100_users___10_min.png" width="50%" height="50%"/>](images/1CPU___100_users___10_min.png) | <a href="gatling-rep/simulation___1CPU___100_users___10_min.zip" >download</a> |
 | 1 | 250 | 35000 ms<br/>33% failed | [<img src="images/1CPU___250_users___10_min.png" width="50%" height="50%"/>](images/1CPU___100_users___10_min.png) | <a href="gatling-rep/simulation___1CPU___250_users___10_min.zip" >download</a> |
-| <b class="aaa">2</b> | 500 | 380 ms | [<img src="images/2CPU___500_users___10_min.png" width="50%" height="50%"/>](images/1CPU___100_users___10_min.png) | <a href="gatling-rep/simulation___2CPU___500_users___10_min.zip" >download</a> |
+| **2** | 500 | 380 ms | [<img src="images/2CPU___500_users___10_min.png" width="50%" height="50%"/>](images/1CPU___100_users___10_min.png) | <a href="gatling-rep/simulation___2CPU___500_users___10_min.zip" >download</a> |
 
 VisualVM CPU/RAM consumption
 -------------
