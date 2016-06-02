@@ -1,4 +1,4 @@
-# Welcome to the eiffel-remrem-generate wiki!
+Welcome to the eiffel-remrem-generate wiki!
 ===================
 
 - [Performance Engineering](Performance)
