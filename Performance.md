@@ -50,7 +50,9 @@ Performance Test Results
 
 | CPU count | requests/sec | screenshot | Gatling report |
 |:---:|:---:|:---:|:---|
-| 1 | 100 | [<img src="images/1CPU___100_users___10_min.png" width="20%" height="20%"/>](images/1CPU___100_users___10_min.png) | <a href="gatling-rep/simulation___1CPU___100_users___10_min.zip" >link</a> |
+| 1 | 100 | [<img src="images/1CPU___100_users___10_min.png" width="50%" height="50%"/>](images/1CPU___100_users___10_min.png) | <a href="gatling-rep/simulation___1CPU___100_users___10_min.zip" >download</a> |
+| 1 | 250 | [<img src="images/1CPU___250_users___10_min.png" width="50%" height="50%"/>](images/1CPU___100_users___10_min.png) | <a href="gatling-rep/simulation___1CPU___250_users___10_min.zip" >download</a> |
+| 2 | 500 | [<img src="images/2CPU___500_users___10_min.png" width="50%" height="50%"/>](images/1CPU___100_users___10_min.png) | <a href="gatling-rep/simulation___2CPU___500_users___10_min.zip" >download</a> |
 
 VisualVM CPU/RAM consumption
 -------------
