@@ -48,7 +48,11 @@ Connection settings (`$CATALINA_HOME/conf/server.xml`): **default**
 Performance Test Results
 -------------
 
-VisualVM memory/CPU consumption
+| CPU count | requests/sec | screenshot | Gatling report |
+|:---:|:---:|:---:|:---|
+| 1 | 100 | [<img src="images/1CPU___100_users___10_min.png" width="20%" height="20%"/>](images/1CPU___100_users___10_min.png) | <a href="gatling-rep/simulation___1CPU___100_users___10_min.zip" >link</a> |
+
+VisualVM CPU/RAM consumption
 -------------
 
 2 CPUs, 500 users/sec, 10 min
