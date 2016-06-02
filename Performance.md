@@ -20,9 +20,6 @@ x86_64
 
 $ cat /etc/centos-release
 CentOS Linux release 7.2.1511 (Core) 
-
-$ echo $CATALINA_OPTS
--Xms512M -Xmx1G
 ```
 
 Tomcat 7 settings
