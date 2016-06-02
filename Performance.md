@@ -51,8 +51,15 @@ Performance Test Results
 VisualVM memory/CPU consumption
 -------------
 
+2 CPUs, 500 users/sec, 10 min
+
+![2 CPUs, 500 users/sec](images/VisualVM___2CPU___500_users___10_min.png)
+
+
+VisualVM CPU sampler report
+-------------
+
 2 CPUs, 500 users/sec
 
 ![2 CPUs, 500 users/sec](images/CPU_sampler.png)
 
-[<img src="images/CPU_sampler.png" width="50%" height="50%" />](images/CPU_sampler.png)
